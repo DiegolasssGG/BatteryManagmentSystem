@@ -1,0 +1,321 @@
+(ExpressProject "InitialDraft"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "25.1 S050 (4459063)  [7/18/2026]-[12/11/26]")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File ".\libraries\capture\library1.olb"
+        (Type "Schematic Library"))
+      (File ".\libraries\capture\cmp-002-00125-1.olb"
+        (Type "Schematic Library"))
+      (File ".\libraries\capture\isl83488ibz-t.olb"
+        (Type "Schematic Library"))
+      (File ".\libraries\capture\library3.olb"
+        (Type "Schematic Library"))
+      (File ".\libraries\capture\library4.olb"
+        (Type "Schematic Library"))
+      (File ".\libraries\capture\library5.olb"
+        (Type "Schematic Library"))
+      (File ".\libraries\capture\library6.olb"
+        (Type "Schematic Library"))
+      (File ".\libraries\capture\library7.olb"
+        (Type "Schematic Library")))
+    ("Allegro Netlist Directory" "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\initialdraft.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (BOM_Scope "0")
+    (BOM_Mode "0")
+    (BOM_Report_File ".\Manufacturing\INITIALDRAFT.BOM")
+    (BOM_Merge_Include "FALSE")
+    (BOM_Property_Combine_7.0
+       "{Item}\t{Quantity}\t{Reference}\t{BOM Value}\t{Manufacturer Name}\t{Manufacturer Part Number}")
+    (BOM_Header
+       "Item\tQuantity\tReference\tValue\tManufacturer\tManufacturer Part Number")
+    (BOM_Include_File ".\Manufacturing\INITIALDRAFT.INC")
+    (BOM_Include_File_Combine_7.0
+       "{Item}\t{Quantity}\t{Reference}\t{BOM Value}\t{Manufacturer Name}\t{Manufacturer Part Number}")
+    (BOM_One_Part_Per_Line "FALSE")
+    (Open_BOM_in_Excel "TRUE")
+    (BOM_View_Output "FALSE")
+    (ANNOTATE_Scope "0")
+    (ANNOTATE_Mode "1")
+    (ANNOTATE_Action "3")
+    (Annotate_Page_Order "0")
+    (ANNOTATE_Reset_References_to_1 "FALSE")
+    (ANNOTATE_No_Page_Number_Change "FALSE")
+    (ANNOTATE_Property_Combine "{Value}{Source Package}{POWER_GROUP}")
+    (ANNOTATE_IncludeNonPrimitive "FALSE")
+    (ANNOTATE_PreserveDesignator "FALSE")
+    (ANNOTATE_PreserveUserEdits "FALSE")
+    (ANNOTATE_Refdes_Control_Required "FALSE")
+    (Update_Instace_for_External_Design "FALSE")
+    (Annotate_type "Left-Right")
+    (width_pages "100")
+    (width_start "80")
+    (width_End "80")
+    (IREFReportFile ".\Manufacturing\INITIALDRAFT.csv")
+    (IREFViewOutput "0")
+    (EXPORT_Scope "0")
+    (EXPORT_Contents "0")
+    (EXPORT_File_Name ".\Manufacturing\BOM-COMPLETA.EXP")
+    (DRC_Scope "0")
+    (DRC_Action "0")
+    (DRC_Create_Warnings "TRUE")
+    (DRC_View_Output "TRUE")
+    (DRC_View_Output_Type "2")
+    (DRC_Preserved_Waived "FALSE")
+    (RUN_Online_Rules "TRUE")
+    (DRC_Run_Electrical_Rules "TRUE")
+    (DRC_Check_Single_Node_Nets "TRUE")
+    (DRC_Check_No_Driving_Source "TRUE")
+    (DRC_Check_Duplicate_NetNames "TRUE")
+    (DRC_Check_Off-Page_Connectors "FALSE")
+    (DRC_Check_Ports "FALSE")
+    (DRC_Check_Unconnected_Nets "TRUE")
+    (DRC_Check_Floating_Pins "TRUE")
+    (DRC_SDT_Compatibility "FALSE")
+    (DRC_Check_Single_Node_Nets_Online "TRUE")
+    (DRC_Check_No_Driving_Source_Online "FALSE")
+    (DRC_Check_Duplicate_NetNames_Online "TRUE")
+    (DRC_Check_Off-Page_Connectors_Online "FALSE")
+    (DRC_Check_Ports_Online "FALSE")
+    (DRC_Check_Unconnected_Nets_Online "FALSE")
+    (DRC_Check_Floating_Pins_Online "FALSE")
+    (DRC_Run_Electrical_Reports "TRUE")
+    (DRC_Report_Netnames "FALSE")
+    (DRC_Report_Off-grid_Objects "FALSE")
+    (DRC_Report_Ports_and_Off-page_Connectors "FALSE")
+    (DRC_Check_for_Misleading_TAP "FALSE")
+    (DRC_Run_Physical_Rules "TRUE")
+    (DRC_Check_Physical_Power_Pins_Visibility "TRUE")
+    (DRC_Check_PCB_Footprint_Property "TRUE")
+    (DRC_Check_Normal_Convert_View_Sync "TRUE")
+    (DRC_Check_Incorrect_PinGroup_Assignment "TRUE")
+    (DRC_Check_High_Speed_Props_Syntax "TRUE")
+    (DRC_Check_Missing_Pin_Numbers "TRUE")
+    (DRC_Check_Device_With_No_Pins "TRUE")
+    (DRC_Check_Power_Ground_Short "TRUE")
+    (DRC_Check_Name_Prop_For_HierBlocks "TRUE")
+    (DRC_Check_Physical_Power_Pins_Visibility_Online "FALSE")
+    (DRC_Check_PCB_Footprint_Property_Online "TRUE")
+    (DRC_Check_Normal_Convert_View_Sync_Online "FALSE")
+    (DRC_Check_Incorrect_PinGroup_Assignment_Online "TRUE")
+    (DRC_Check_Missing_Pin_Numbers_Online "TRUE")
+    (DRC_Check_Device_With_No_Pins_Online "FALSE")
+    (DRC_Check_Power_Ground_Short_Online "FALSE")
+    (DRC_Check_Name_Prop_For_HierBlocks_Online "FALSE")
+    (DRC_Run_Physical_Reports "TRUE")
+    (DRC_Visible_Power_pins "FALSE")
+    (DRC_Report_Unused_Part_Packages "TRUE")
+    (DRC_Type_Mismatch "TRUE")
+    (DRC_Identical_References "TRUE")
+    (DRC_Run_Simulation_Rules "TRUE")
+    (DRC_Check_Pspice_Model_Lib_Path_Online "FALSE")
+    (DRC_Run_Custom_Rules "FALSE")
+    (DRC_Report_File ".\Manufacturing\Capture-DRC.drc")
+    ("Allegro Netlist Output Board File" ".\InitialDraft.brd"))
+  (Folder "Layout"
+    (File ".\InitialDraft.brd"
+      (Type "Board File")
+      (OutputBoard ".\InitialDraft.brd")
+      (NetListPath ".\allegro")
+      (ActiveBoard "1")))
+  (Folder "Outputs"
+    (Sort User)
+    (File ".\manufacturing\initialdraft.bom"
+      (Type "Report"))
+    (File ".\allegro\pstxnet.dat"
+      (Type "Report")
+      (DisplayName "pstxnet.dat"))
+    (File ".\allegro\pstxprt.dat"
+      (Type "Report")
+      (DisplayName "pstxprt.dat"))
+    (File ".\allegro\pstchip.dat"
+      (Type "Report")
+      (DisplayName "pstchip.dat")))
+  (Folder "Referenced Projects")
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (Folder "Logs"
+    (File ".\allegro\netlist.log"
+      (Type "Log File")
+      (LogFile ".\allegro\netlist.log"))
+    (File ".\allegro\netrev.lst"
+      (Type "Log File")
+      (LogFile ".\allegro\netrev.lst"))
+    (File ".\allegro\eco.txt"
+      (Type "Log File")
+      (LogFile ".\allegro\eco.txt")))
+  (MPSSessionName "diego")
+  (PartMRUSelector
+    (5015
+      (FullPartName "5015.Normal")
+      (LibraryName ".\Libraries\Capture\5015.OLB")
+      (DeviceIndex "0"))
+    (PORTNO-R
+      (LibraryName ".\Libraries\Capture\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (TestPoint
+      (FullPartName "TestPoint.Normal")
+      (LibraryName ".\Libraries\Capture\LIBRARY7.OLB")
+      (DeviceIndex "0"))
+    (OFFPAGELEFT-L
+      (LibraryName ".\Libraries\Capture\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (87831-1420
+      (FullPartName "87831-1420.Normal")
+      (LibraryName ".\Libraries\Capture\87831-1420.OLB")
+      (DeviceIndex "0"))
+    (CMP-031-00022-1
+      (FullPartName "CMP-031-00022-1.Normal")
+      (LibraryName ".\Libraries\Capture\LIBRARY6.OLB")
+      (DeviceIndex "0"))
+    (CMP-002-00124-1
+      (FullPartName "CMP-002-00124-1.Normal")
+      (LibraryName ".\Libraries\Capture\LIBRARY5.OLB")
+      (DeviceIndex "0"))
+    (AMC3301QDWERQ1
+      (FullPartName "AMC3301QDWERQ1.Normal")
+      (LibraryName ".\Libraries\Capture\AMC3301QDWERQ1.OLB")
+      (DeviceIndex "0"))
+    (0154.062DR.
+      (FullPartName "0154.062DR..Normal")
+      (LibraryName ".\Libraries\Capture\0154.062DR..OLB")
+      (DeviceIndex "0"))
+    (430450400
+      (FullPartName "430450400.Normal")
+      (LibraryName ".\Libraries\Capture\WM1814-ND.OLB")
+      (DeviceIndex "0"))
+    (OFFPAGELEFT-R
+      (LibraryName ".\Libraries\Capture\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    ("5 pin plug circular m 12"
+      (FullPartName "5 pin plug circular m 12.Normal")
+      (LibraryName ".\Libraries\Capture\LIBRARY4.OLB")
+      (DeviceIndex "0"))
+    (MCP2515-I_SO
+      (FullPartName "MCP2515-I_SO.Normal")
+      (LibraryName ".\Libraries\Capture\MCP2515-I_SO.OLB")
+      (DeviceIndex "0"))
+    (Si8621BC-B-IS
+      (FullPartName "Si8621BC-B-IS.Normal")
+      (LibraryName ".\Libraries\Capture\SI8621BC-B-IS.OLB")
+      (DeviceIndex "0"))
+    (SN65HVD251QDRQ1
+      (FullPartName "SN65HVD251QDRQ1.Normal")
+      (LibraryName ".\Libraries\Capture\SN65HVD251QDRQ1.OLB")
+      (DeviceIndex "0"))
+    (LM78L05ACMX_NOPB
+      (FullPartName "LM78L05ACMX_NOPB.Normal")
+      (LibraryName ".\Libraries\Capture\LM78L05ACMX_NOPB.OLB")
+      (DeviceIndex "0"))
+    (LM78L05ACM_NOPB
+      (FullPartName "LM78L05ACM_NOPB.Normal")
+      (LibraryName ".\Libraries\Capture\LM78L05ACM_NOPB.OLB")
+      (DeviceIndex "0"))
+    (430450822
+      (FullPartName "430450822.Normal")
+      (LibraryName ".\Libraries\Capture\WM2681-ND.OLB")
+      (DeviceIndex "0"))
+    (AD7734BRUZ
+      (FullPartName "AD7734BRUZ.Normal")
+      (LibraryName ".\Libraries\Capture\505-AD7734BRUZ-ND.OLB")
+      (DeviceIndex "0"))
+    (GND
+      (LibraryName ".\Libraries\Capture\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (VCC_ARROW
+      (LibraryName ".\Libraries\Capture\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (CMP-006-0023-1
+      (FullPartName "CMP-006-0023-1.Normal")
+      (LibraryName ".\Libraries\Capture\LIBRARY3.OLB")
+      (DeviceIndex "0"))
+    (ISL83488IBZ-T
+      (FullPartName "ISL83488IBZ-T.Normal")
+      (LibraryName ".\Libraries\Capture\ISL83488IBZ-T.OLB")
+      (DeviceIndex "0"))
+    (2125281201
+      (FullPartName "2125281201.Normal")
+      (LibraryName ".\Libraries\Capture\900-2125281201-ND.OLB")
+      (DeviceIndex "0"))
+    (CMP-002-00125-1
+      (FullPartName "CMP-002-00125-1.Normal")
+      (LibraryName ".\Libraries\Capture\CMP-002-00125-1.OLB")
+      (DeviceIndex "0")))
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\initialdraft.dsn")
+      (Path "Design Resources" ".\initialdraft.dsn" "SCHEMATIC1")
+      (Path "Design Resources" "Library")
+      (Path "Outputs")
+      (Select "Design Resources" ".\initialdraft.dsn"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 186 0 338"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 24 5 1579 24 356")
+        (Scroll "0 455")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path ".\initialdraft.dsn")
+      (Schematic "SCHEMATIC1")
+      (Page "POWAHR"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 0 0 5 1579 24 356")
+        (Scroll "98 151")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path ".\initialdraft.dsn")
+      (Schematic "SCHEMATIC1")
+      (Page "Microcontroller"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1579 24 356")
+        (Scroll "-11 171")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path ".\initialdraft.dsn")
+      (Schematic "SCHEMATIC1")
+      (Page "UARTBridge_BPS_State_Display"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1579 24 356")
+        (Scroll "98 50")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path ".\initialdraft.dsn")
+      (Schematic "SCHEMATIC1")
+      (Page "Contactors_Relays"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1579 24 356")
+        (Scroll "88 746")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path ".\initialdraft.dsn")
+      (Schematic "SCHEMATIC1")
+      (Page "MULTI_P_CURRENT")))
+  (LastUsedLibraryBrowseDirectory ".\Libraries\Capture"))

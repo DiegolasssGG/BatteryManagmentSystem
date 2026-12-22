@@ -1,0 +1,9 @@
+OrCAD X Capture CIS 25.1 - Online DRC review, December 11, 2026
+Errors: 0
+Physical warnings: 0
+Electrical warnings: 4 (ORCAP-1600, net has fewer than two connections):
+BPS_UP
+RELAYMODELU_ARRAY
+N36199
+RELAYMODUEL_MCPC
+Original schematic connectivity retained. This is a summary of the observed Online DRC status.

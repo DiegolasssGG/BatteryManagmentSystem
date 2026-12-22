@@ -1,0 +1,10 @@
+OrCAD X Presto 25.1 - final board verification, December 11, 2026
+DRC status: Up to Date
+DRC errors: 0
+Shorting errors: 0
+Waived DRC errors: 0
+Unrouted connections: 0 / 926
+Unrouted nets: 0 / 241
+Unplaced components: 0 / 367
+Layer stack: TOP, L2, L3, BOTTOM
+Native DRC update log included separately.

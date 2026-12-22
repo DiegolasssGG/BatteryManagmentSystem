@@ -1,0 +1,5148 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 25.1.0 d001Dec-11-2026 at 01:37:47 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='INITIALDRAFT';
+ POST_TIME='Jul 18 2026 01:42:06';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ C1 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS2418@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins2418@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins2418@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(850,620)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(850,620,870,650)',
+ SECTION='';
+
+PART_NAME
+ C10 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS10542@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins10542@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins10542@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(50,400)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(50,400,80,420)',
+ SECTION='';
+
+PART_NAME
+ C11 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS10642@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins10642@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins10642@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(50,470)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(50,470,80,490)',
+ SECTION='';
+
+PART_NAME
+ C12 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS10968@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins10968@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins10968@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(50,590)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(50,590,80,610)',
+ SECTION='';
+
+PART_NAME
+ C13 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS11008@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins11008@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins11008@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(50,660)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(50,660,80,680)',
+ SECTION='';
+
+PART_NAME
+ C14 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS11584@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins11584@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins11584@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(270,530)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(270,530,300,550)',
+ SECTION='';
+
+PART_NAME
+ C15 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS11614@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins11614@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins11614@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(180,500)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(180,500,200,530)',
+ SECTION='';
+
+PART_NAME
+ C16 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS14486@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins14486@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins14486@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1370,410)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1370,410,1400,430)',
+ SECTION='';
+
+PART_NAME
+ C17 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS14538@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins14538@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins14538@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1370,340)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1370,340,1400,360)',
+ SECTION='';
+
+PART_NAME
+ C18 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS14811@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins14811@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins14811@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1390,620)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1390,620,1420,640)',
+ SECTION='';
+
+PART_NAME
+ C19 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS14863@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins14863@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins14863@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1390,550)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1390,550,1420,570)',
+ SECTION='';
+
+PART_NAME
+ C2 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS2903@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins2903@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins2903@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1100,630)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1100,630,1120,660)',
+ SECTION='';
+
+PART_NAME
+ C20 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS15117@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins15117@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins15117@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1310,680)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1310,680,1330,710)',
+ SECTION='';
+
+PART_NAME
+ C21 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS16001@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins16001@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins16001@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1190,250)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1190,250,1210,280)',
+ SECTION='';
+
+PART_NAME
+ C22 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS16031@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins16031@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins16031@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1240,250)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1240,250,1260,280)',
+ SECTION='';
+
+PART_NAME
+ C23 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS20035@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins20035@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins20035@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(200,110)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(200,110,230,130)',
+ SECTION='';
+
+PART_NAME
+ C24 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS23010@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins23010@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins23010@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2320,140)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2320,140,2340,170)',
+ SECTION='';
+
+PART_NAME
+ C25 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS26437@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins26437@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins26437@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(780,180)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(780,180,800,210)',
+ SECTION='';
+
+PART_NAME
+ C26 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS26590@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins26590@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins26590@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,180)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(840,180,860,210)',
+ SECTION='';
+
+PART_NAME
+ C27 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS27173@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins27173@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins27173@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(190,240)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(190,240,210,270)',
+ SECTION='';
+
+PART_NAME
+ C28 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS27203@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins27203@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins27203@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,240)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,240,270,270)',
+ SECTION='';
+
+PART_NAME
+ C29 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS28751@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins28751@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins28751@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(780,430)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(780,430,800,460)',
+ SECTION='';
+
+PART_NAME
+ C3 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS3083@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins3083@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins3083@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(760,440)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(760,440,780,470)',
+ SECTION='';
+
+PART_NAME
+ C30 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS28771@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins28771@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins28771@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,430)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(840,430,860,460)',
+ SECTION='';
+
+PART_NAME
+ C31 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS28905@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins28905@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins28905@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(190,490)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(190,490,210,520)',
+ SECTION='';
+
+PART_NAME
+ C32 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS28925@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins28925@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins28925@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,490)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,490,270,520)',
+ SECTION='';
+
+PART_NAME
+ C33 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS29695@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins29695@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins29695@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(780,680)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(780,680,800,710)',
+ SECTION='';
+
+PART_NAME
+ C34 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS29715@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins29715@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins29715@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,680)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(840,680,860,710)',
+ SECTION='';
+
+PART_NAME
+ C35 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS29849@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins29849@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins29849@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(190,740)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(190,740,210,770)',
+ SECTION='';
+
+PART_NAME
+ C36 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS29869@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins29869@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins29869@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,740)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,740,270,770)',
+ SECTION='';
+
+PART_NAME
+ C37 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS30695@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins30695@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins30695@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(780,930)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(780,930,800,960)',
+ SECTION='';
+
+PART_NAME
+ C38 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS30715@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins30715@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins30715@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,930)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(840,930,860,960)',
+ SECTION='';
+
+PART_NAME
+ C39 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS30849@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins30849@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins30849@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(190,990)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(190,990,210,1020)',
+ SECTION='';
+
+PART_NAME
+ C4 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS3483@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins3483@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins3483@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1060,430)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1060,430,1080,460)',
+ SECTION='';
+
+PART_NAME
+ C40 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS30869@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins30869@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins30869@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,990)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,990,270,1020)',
+ SECTION='';
+
+PART_NAME
+ C41 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS31747@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins31747@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins31747@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(780,1170)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(780,1170,800,1200)',
+ SECTION='';
+
+PART_NAME
+ C42 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS31767@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins31767@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins31767@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,1170)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(840,1170,860,1200)',
+ SECTION='';
+
+PART_NAME
+ C43 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS31901@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins31901@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins31901@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(190,1230)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(190,1230,210,1260)',
+ SECTION='';
+
+PART_NAME
+ C44 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS31921@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins31921@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins31921@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,1230)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,1230,270,1260)',
+ SECTION='';
+
+PART_NAME
+ C45 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS32854@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins32854@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins32854@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(780,1430)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(780,1430,800,1460)',
+ SECTION='';
+
+PART_NAME
+ C46 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS32874@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins32874@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins32874@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,1430)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(840,1430,860,1460)',
+ SECTION='';
+
+PART_NAME
+ C47 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS33008@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins33008@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins33008@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(190,1490)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(190,1490,210,1520)',
+ SECTION='';
+
+PART_NAME
+ C48 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS33028@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins33028@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins33028@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,1490)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,1490,270,1520)',
+ SECTION='';
+
+PART_NAME
+ C49 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS46008@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins46008@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins46008@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2320,320)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2320,320,2340,350)',
+ SECTION='';
+
+PART_NAME
+ C5 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS3804@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins3804@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins3804@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1100,280)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1100,280,1120,310)',
+ SECTION='';
+
+PART_NAME
+ C50 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS46570@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins46570@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins46570@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2440,470)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2440,470,2460,500)',
+ SECTION='';
+
+PART_NAME
+ C51 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS47144@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins47144@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins47144@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2450,1070)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2450,1070,2470,1100)',
+ SECTION='';
+
+PART_NAME
+ C52 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS47728@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins47728@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins47728@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2320,1530)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2320,1530,2340,1560)',
+ SECTION='';
+
+PART_NAME
+ C53 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS48324@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins48324@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins48324@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2320,1730)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2320,1730,2340,1760)',
+ SECTION='';
+
+PART_NAME
+ C54 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS103919@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins103919@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins103919@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(230,1820)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(230,1820,250,1850)',
+ SECTION='';
+
+PART_NAME
+ C55 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS103939@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins103939@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins103939@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(190,1820)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(190,1820,210,1850)',
+ SECTION='';
+
+PART_NAME
+ C56 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS106337@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins106337@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins106337@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(630,1680)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(630,1680,660,1700)',
+ SECTION='';
+
+PART_NAME
+ C57 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS115521@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins115521@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins115521@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,1640)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,1640,280,1660)',
+ SECTION='';
+
+PART_NAME
+ C58 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS115541@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins115541@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins115541@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,1700)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,1700,280,1720)',
+ SECTION='';
+
+PART_NAME
+ C59 'CAP1_SMC1206_100NF':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS122509@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins122509@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page10_ins122509@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(120,300)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(120,300,140,330)',
+ SECTION='';
+
+PART_NAME
+ C6 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS4127@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins4127@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins4127@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1310,280)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1310,280,1330,310)',
+ SECTION='';
+
+PART_NAME
+ C60 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS127142@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins127142@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins127142@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(150,120)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(150,120,170,150)',
+ SECTION='';
+
+PART_NAME
+ C61 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS127162@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins127162@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins127162@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(90,120)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(90,120,110,150)',
+ SECTION='';
+
+PART_NAME
+ C62 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS127450@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins127450@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins127450@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(210,180)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(210,180,230,210)',
+ SECTION='';
+
+PART_NAME
+ C63 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS127470@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins127470@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins127470@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(270,180)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(270,180,290,210)',
+ SECTION='';
+
+PART_NAME
+ C64 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS130541@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins130541@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins130541@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(940,90)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(940,90,970,110)',
+ SECTION='';
+
+PART_NAME
+ C65 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS130918@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins130918@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins130918@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(790,260)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(790,260,820,280)',
+ SECTION='';
+
+PART_NAME
+ C66 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS130948@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins130948@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins130948@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(790,320)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(790,320,820,340)',
+ SECTION='';
+
+PART_NAME
+ C67 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS131041@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins131041@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins131041@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(630,320)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(630,320,650,350)',
+ SECTION='';
+
+PART_NAME
+ C68 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS131982@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins131982@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins131982@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(920,450)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(920,450,950,470)',
+ SECTION='';
+
+PART_NAME
+ C69 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS132137@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins132137@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins132137@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(920,500)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(920,500,950,520)',
+ SECTION='';
+
+PART_NAME
+ C7 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS6053@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins6053@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins6053@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1330,450)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1330,450,1350,480)',
+ SECTION='';
+
+PART_NAME
+ C70 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS132919@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins132919@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins132919@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(650,810)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(650,810,670,840)',
+ SECTION='';
+
+PART_NAME
+ C71 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS132949@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins132949@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins132949@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(580,810)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(580,810,600,840)',
+ SECTION='';
+
+PART_NAME
+ C72 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS133242@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins133242@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins133242@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1240,850)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1240,850,1260,880)',
+ SECTION='';
+
+PART_NAME
+ C73 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS133262@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins133262@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins133262@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1320,850)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1320,850,1340,880)',
+ SECTION='';
+
+PART_NAME
+ C74 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS134481@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins134481@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins134481@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(220,110)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(220,110,240,140)',
+ SECTION='';
+
+PART_NAME
+ C75 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS134511@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins134511@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins134511@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(300,110)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(300,110,320,140)',
+ SECTION='';
+
+PART_NAME
+ C76 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS135127@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins135127@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins135127@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(380,130)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(380,130,400,160)',
+ SECTION='';
+
+PART_NAME
+ C77 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS135147@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins135147@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins135147@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,130)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(420,130,440,160)',
+ SECTION='';
+
+PART_NAME
+ C78 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS136041@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins136041@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins136041@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(590,410)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(590,410,610,440)',
+ SECTION='';
+
+PART_NAME
+ C79 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS136230@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins136230@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins136230@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(740,450)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(740,450,760,480)',
+ SECTION='';
+
+PART_NAME
+ C8 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS7572@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins7572@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins7572@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(90,1090)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(90,1090,120,1110)',
+ SECTION='';
+
+PART_NAME
+ C80 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS136560@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins136560@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins136560@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(660,540)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(660,540,680,570)',
+ SECTION='';
+
+PART_NAME
+ C81 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS136915@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins136915@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins136915@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(800,960)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(800,960,820,990)',
+ SECTION='';
+
+PART_NAME
+ C82 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS137177@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins137177@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins137177@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(500,960)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(500,960,520,990)',
+ SECTION='';
+
+PART_NAME
+ C83 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS137207@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins137207@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins137207@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(540,960)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(540,960,560,990)',
+ SECTION='';
+
+PART_NAME
+ C84 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS137344@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins137344@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins137344@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(390,880)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(390,880,410,910)',
+ SECTION='';
+
+PART_NAME
+ C85 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS137461@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins137461@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins137461@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(440,760)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(440,760,460,790)',
+ SECTION='';
+
+PART_NAME
+ C86 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS137491@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins137491@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins137491@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(510,760)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(510,760,530,790)',
+ SECTION='';
+
+PART_NAME
+ C87 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS137521@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins137521@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins137521@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(510,810)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(510,810,530,840)',
+ SECTION='';
+
+PART_NAME
+ C88 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS138182@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins138182@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins138182@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(840,1010)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(840,1010,860,1040)',
+ SECTION='';
+
+PART_NAME
+ C89 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS138259@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins138259@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins138259@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(880,1010)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(880,1010,900,1040)',
+ SECTION='';
+
+PART_NAME
+ C9 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS8320@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins8320@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins8320@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(440,1100)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(440,1100,470,1120)',
+ SECTION='';
+
+PART_NAME
+ C90 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS138863@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins138863@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins138863@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1040,690)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1040,690,1070,710)',
+ SECTION='';
+
+PART_NAME
+ C91 'CAP1_SMC1206_CAP1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS139005@SYMBOLS_ALL.CAP1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins139005@symbols_all.\cap1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins139005@symbols_all.\cap1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1030,970)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1030,970,1050,1000)',
+ SECTION='';
+
+PART_NAME
+ CR1 'ES2A-13-F_SMSMB_ES2A-13-F':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS118135@ORCADCAPTUREOLB.ES2A-13-F.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins118135@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins118135@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(90,420)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(90,420,110,440)',
+ SECTION='';
+
+PART_NAME
+ CR2 'ES2A-13-F_SMSMB_ES2A-13-F':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS118965@ORCADCAPTUREOLB.ES2A-13-F.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins118965@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins118965@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(360,420)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(360,420,380,440)',
+ SECTION='';
+
+PART_NAME
+ CR3 'ES2A-13-F_SMSMB_ES2A-13-F':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS119450@ORCADCAPTUREOLB.ES2A-13-F.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins119450@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins119450@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(630,420)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(630,420,650,440)',
+ SECTION='';
+
+PART_NAME
+ CR4 'ES2A-13-F_SMSMB_ES2A-13-F':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS119949@ORCADCAPTUREOLB.ES2A-13-F.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins119949@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins119949@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(900,420)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(900,420,920,440)',
+ SECTION='';
+
+PART_NAME
+ CR5 'ES2A-13-F_SMSMB_ES2A-13-F':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS120464@ORCADCAPTUREOLB.ES2A-13-F.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins120464@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins120464@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1170,420)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1170,420,1190,440)',
+ SECTION='';
+
+PART_NAME
+ CR6 'ES2A-13-F_SMSMB_ES2A-13-F':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS120993@ORCADCAPTUREOLB.ES2A-13-F.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins120993@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins120993@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1440,420)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1440,420,1460,440)',
+ SECTION='';
+
+PART_NAME
+ CR7 'ES2A-13-F_SMSMB_ES2A-13-F':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS129209@ORCADCAPTUREOLB.ES2A-13-F.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins129209@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins129209@orcadcaptureolb.\es2a-13-f.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(430,900)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(430,900,450,920)',
+ SECTION='';
+
+PART_NAME
+ D1 'SCHOTTKY_DIODE_IND_LQH31CN100K03L_SCHOTTKY_DIODE':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS2002@SYMBOLS.SCHOTTKY_DIODE.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins2002@symbols.\schottky_diode.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins2002@symbols.\schottky_diode.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,550)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(560,550,590,570)',
+ SECTION='';
+
+PART_NAME
+ D2 'SCHOTTKY_DIODE_IND_LQH31CN100K03L_SCHOTTKY_DIODE':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS2081@SYMBOLS.SCHOTTKY_DIODE.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins2081@symbols.\schottky_diode.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins2081@symbols.\schottky_diode.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,600)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(560,600,590,620)',
+ SECTION='';
+
+PART_NAME
+ D3 'SCHOTTKY_DIODE_IND_LQH31CN100K03L_SCHOTTKY_DIODE':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS2325@SYMBOLS.SCHOTTKY_DIODE.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins2325@symbols.\schottky_diode.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins2325@symbols.\schottky_diode.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(710,640)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(710,640,730,670)',
+ SECTION='';
+
+PART_NAME
+ F1 '0697H0400-02_0697_BEL_FUSE':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS1187@5923-0697H0400-02CT-ND.0697H0400-02.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins1187@\5923-0697h0400-02ct-nd\.\0697h0400-02.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins1187@\5923-0697h0400-02ct-nd\.\0697h0400-02.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(650,520)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(650,520,670,540)',
+ SECTION='';
+
+PART_NAME
+ F2 '0697H0400-02_0697_BEL_FUSE':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS122437@5923-0697H0400-02CT-ND.0697H0400-02.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins122437@\5923-0697h0400-02ct-nd\.\0697h0400-02.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page10_ins122437@\5923-0697h0400-02ct-nd\.\0697h0400-02.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(530,410)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(530,410,550,430)',
+ SECTION='';
+
+PART_NAME
+ F3 '0697H0400-02_0697_BEL_FUSE':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS129304@5923-0697H0400-02CT-ND.0697H0400-02.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins129304@\5923-0697h0400-02ct-nd\.\0697h0400-02.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins129304@\5923-0697h0400-02ct-nd\.\0697h0400-02.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(400,740)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(400,740,420,760)',
+ SECTION='';
+
+PART_NAME
+ F4 '0697H0400-02_0697_BEL_FUSE':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS130453@5923-0697H0400-02CT-ND.0697H0400-02.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins130453@\5923-0697h0400-02ct-nd\.\0697h0400-02.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins130453@\5923-0697h0400-02ct-nd\.\0697h0400-02.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(930,40)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(930,40,950,60)',
+ SECTION='';
+
+PART_NAME
+ F5 '0154.062DR._0154062DR_0154.062DR.':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS134201@0154.062DR..0154.062DR..NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins134201@\0154.062dr.\.\0154.062dr..normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins134201@\0154.062dr.\.\0154.062dr..normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(520,410)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(520,410,530,440)',
+ SECTION='';
+
+PART_NAME
+ IC2 'LM78L05ACMX_NOPB_SOIC127P600X175-8N_LM78L05ACMX_NOPB':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS130226@LM78L05ACMX_NOPB.LM78L05ACMX_NOPB.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins130226@lm78l05acmx_nopb.\lm78l05acmx_nopb.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins130226@lm78l05acmx_nopb.\lm78l05acmx_nopb.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(910,160)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(910,160,990,210)',
+ SECTION='';
+
+PART_NAME
+ IC3 'SN65HVD251QDRQ1_SOIC127P600X175-8N_SN65HVD251QDRQ1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS130275@SN65HVD251QDRQ1.SN65HVD251QDRQ1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins130275@sn65hvd251qdrq1.\sn65hvd251qdrq1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins130275@sn65hvd251qdrq1.\sn65hvd251qdrq1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(390,240)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(390,240,460,290)',
+ SECTION='';
+
+PART_NAME
+ IC4 'SI8621BC-B-IS_SOIC127P600X175-8N_SI8621BC-B-IS':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS130324@SI8621BC-B-IS.SI8621BC-B-IS.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins130324@\si8621bc-b-is\.\si8621bc-b-is.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins130324@\si8621bc-b-is\.\si8621bc-b-is.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(660,500)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(660,500,760,550)',
+ SECTION='';
+
+PART_NAME
+ IC5 'MCP2515-I_SO_SOIC127P1030X265-18N_MCP2515-I_SO':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS130393@MCP2515-I_SO.MCP2515-I_SO.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins130393@\mcp2515-i_so\.\mcp2515-i_so.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins130393@\mcp2515-i_so\.\mcp2515-i_so.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(870,680)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(870,680,980,780)',
+ SECTION='';
+
+PART_NAME
+ IC6 'AMC3301QDWERQ1_SOIC127P1030X265-16N_AMC3301QDWERQ1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS134262@AMC3301QDWERQ1.AMC3301QDWERQ1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins134262@amc3301qdwerq1.\amc3301qdwerq1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins134262@amc3301qdwerq1.\amc3301qdwerq1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(630,840)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(630,840,750,930)',
+ SECTION='';
+
+PART_NAME
+ IC7 'CMP-031-00022-1_SIPTML7007_BU7205HF':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS137060@LIBRARY6.CMP-031-00022-1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins137060@library6.\cmp-031-00022-1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins137060@library6.\cmp-031-00022-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1200,870)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1200,870,1300,920)',
+ SECTION='';
+
+PART_NAME
+ J1 '353180420_CONN_SD-35318-XXXX_04_MOL_CONN_004P_000C_1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS820@WM13195-ND.353180420.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins820@\wm13195-nd\.\353180420.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins820@\wm13195-nd\.\353180420.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(100,550)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(100,550,130,600)',
+ SECTION='';
+
+PART_NAME
+ J10 '430450400_CONN_SD-43045-001_04_MOL_43045-0400':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS134155@WM1814-ND.430450400.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins134155@\wm1814-nd\.\430450400.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins134155@\wm1814-nd\.\430450400.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(450,480)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(450,480,480,530)',
+ SECTION='';
+
+PART_NAME
+ J11 'CMP-002-00124-1_CONN2_900-2182160210CT-ND':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS137025@LIBRARY5.CMP-002-00124-1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins137025@library5.\cmp-002-00124-1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins137025@library5.\cmp-002-00124-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(200,760)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(200,760,250,820)',
+ SECTION='';
+
+PART_NAME
+ J12 '87831-1420_SHDR14W55P200_2X7_1665X630X640P_87831-1420':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS140195@87831-1420.87831-1420.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins140195@\87831-1420\.\87831-1420.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page9_ins140195@\87831-1420\.\87831-1420.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(350,220)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(350,220,400,300)',
+ SECTION='';
+
+PART_NAME
+ J2 '702461404_SHDR14W64P254_2X7_2540X889X927P_70246-1404':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS19858@ORCADCAPTUREOLB.702461404.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins19858@orcadcaptureolb.\702461404.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins19858@orcadcaptureolb.\702461404.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(490,30)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(490,30,640,60)',
+ SECTION='';
+
+PART_NAME
+ J3 '5-146280-2_CONN_5-146280-2_TYCO_5-146280-2':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS21987@ORCADCAPTUREOLB.5-146280-2.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins21987@orcadcaptureolb.\5-146280-2.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins21987@orcadcaptureolb.\5-146280-2.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1100,1000)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1100,1000,1130,1030)',
+ SECTION='';
+
+PART_NAME
+ J4 '5-146280-2_CONN_5-146280-2_TYCO_5-146280-2':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS22019@ORCADCAPTUREOLB.5-146280-2.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins22019@orcadcaptureolb.\5-146280-2.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins22019@orcadcaptureolb.\5-146280-2.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1290,970)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1290,970,1320,1000)',
+ SECTION='';
+
+PART_NAME
+ J5 '6116000-1_0_CONN96_6116000-1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS67775@INITIALDRAFT.6116000-1_0.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins67775@initialdraft.\6116000-1_0.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins67775@initialdraft.\6116000-1_0.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2870,890)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2870,890,2930,1410)',
+ SECTION='';
+
+PART_NAME
+ J6 'CMP-002-00125-1_SIPTML6006_0430450607':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS121762@CMP-002-00125-1.CMP-002-00125-1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins121762@\cmp-002-00125-1\.\cmp-002-00125-1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins121762@\cmp-002-00125-1\.\cmp-002-00125-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(910,180)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(910,180,960,220)',
+ SECTION='';
+
+PART_NAME
+ J7 '2125281201_CONN_2125280000_12_MOL_CONN_012P_000C_1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS122011@900-2125281201-ND.2125281201.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins122011@\900-2125281201-nd\.\2125281201.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page5_ins122011@\900-2125281201-nd\.\2125281201.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(610,390)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(610,390,640,520)',
+ SECTION='';
+
+PART_NAME
+ J8 'CMP-006-0023-1_J8_PRACTICA_MH_9455511102':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS122363@LIBRARY3.CMP-006-0023-1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins122363@library3.\cmp-006-0023-1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page10_ins122363@library3.\cmp-006-0023-1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(730,290)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(730,290,790,350)',
+ SECTION='';
+
+PART_NAME
+ J9 '430450822_CONN_SD-43045-008_08_MOL_43045-0822':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS123309@WM2681-ND.430450822.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins123309@\wm2681-nd\.\430450822.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins123309@\wm2681-nd\.\430450822.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(700,690)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(700,690,730,780)',
+ SECTION='';
+
+PART_NAME
+ K1 'G5V-1DC3_RELAY_G5V-1_OMR_RELAY_G5V-1DC3':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS118168@ORCADCAPTUREOLB.G5V-1DC3.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins118168@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins118168@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(120,300)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(120,300,220,360)',
+ SECTION='';
+
+PART_NAME
+ K2 'G5V-1DC3_RELAY_G5V-1_OMR_RELAY_G5V-1DC3':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS118889@ORCADCAPTUREOLB.G5V-1DC3.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins118889@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins118889@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(390,300)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(390,300,490,360)',
+ SECTION='';
+
+PART_NAME
+ K3 'G5V-1DC3_RELAY_G5V-1_OMR_RELAY_G5V-1DC3':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS119374@ORCADCAPTUREOLB.G5V-1DC3.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins119374@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins119374@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(660,300)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(660,300,760,360)',
+ SECTION='';
+
+PART_NAME
+ K4 'G5V-1DC3_RELAY_G5V-1_OMR_RELAY_G5V-1DC3':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS119873@ORCADCAPTUREOLB.G5V-1DC3.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins119873@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins119873@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(930,300)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(930,300,1030,360)',
+ SECTION='';
+
+PART_NAME
+ K5 'G5V-1DC3_RELAY_G5V-1_OMR_RELAY_G5V-1DC3':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS120388@ORCADCAPTUREOLB.G5V-1DC3.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins120388@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins120388@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1200,300)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1200,300,1300,360)',
+ SECTION='';
+
+PART_NAME
+ K6 'G5V-1DC3_RELAY_G5V-1_OMR_RELAY_G5V-1DC3':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS120917@ORCADCAPTUREOLB.G5V-1DC3.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins120917@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins120917@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1470,300)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1470,300,1570,360)',
+ SECTION='';
+
+PART_NAME
+ K7 'G5V-1DC3_RELAY_G5V-1_OMR_RELAY_G5V-1DC3':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS129115@ORCADCAPTUREOLB.G5V-1DC3.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins129115@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins129115@orcadcaptureolb.\g5v-1dc3.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(460,830)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(460,830,560,890)',
+ SECTION='';
+
+PART_NAME
+ L1 'IND_IND_LQH31CN100K03L_IND':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS1975@SYMBOLS.IND.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins1975@symbols.\ind.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins1975@symbols.\ind.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1110,410)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1110,410,1150,420)',
+ SECTION='';
+
+PART_NAME
+ L2 'IND_IND_LQH31CN100K03L_IND':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS3759@SYMBOLS.IND.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins3759@symbols.\ind.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins3759@symbols.\ind.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1170,260)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1170,260,1210,270)',
+ SECTION='';
+
+PART_NAME
+ LED1 'LTST-C230KGKT_LED_LTST-C230KGKT_LTO_LED GREEN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS1681@160-1456-2-ND.LTST-C230KGKT.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins1681@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins1681@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,630)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(420,630,450,660)',
+ SECTION='';
+
+PART_NAME
+ LED10 'LTST-C230KGKT_LED_LTST-C230KGKT_LTO_LED GREEN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS109836@160-1456-2-ND.LTST-C230KGKT.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins109836@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins109836@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(650,1620)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(650,1620,680,1650)',
+ SECTION='';
+
+PART_NAME
+ LED2 'LTST-C230KGKT_LED_LTST-C230KGKT_LTO_LED GREEN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS1799@160-1456-2-ND.LTST-C230KGKT.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins1799@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins1799@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(270,630)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(270,630,300,660)',
+ SECTION='';
+
+PART_NAME
+ LED3 'LTST-C230KGKT_LED_LTST-C230KGKT_LTO_LED GREEN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS4203@160-1456-2-ND.LTST-C230KGKT.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins4203@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins4203@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1240,280)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1240,280,1270,310)',
+ SECTION='';
+
+PART_NAME
+ LED4 'LTST-C230KGKT_LED_LTST-C230KGKT_LTO_LED GREEN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS5997@160-1456-2-ND.LTST-C230KGKT.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins5997@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins5997@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1230,430)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1230,430,1260,460)',
+ SECTION='';
+
+PART_NAME
+ LED5 'LTST-C230KGKT_LED_LTST-C230KGKT_LTO_LED GREEN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS6687@160-1456-2-ND.LTST-C230KGKT.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins6687@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins6687@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1230,600)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1230,600,1260,630)',
+ SECTION='';
+
+PART_NAME
+ LED6 'LTST-C230KGKT_LED_LTST-C230KGKT_LTO_LED RED':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS17083@160-1456-2-ND.LTST-C230KGKT.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins17083@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins17083@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1390,100)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1390,100,1420,130)',
+ SECTION='';
+
+PART_NAME
+ LED7 'LTST-C230KGKT_LED_LTST-C230KGKT_LTO_LED RED':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS17113@160-1456-2-ND.LTST-C230KGKT.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins17113@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins17113@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1390,160)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1390,160,1420,190)',
+ SECTION='';
+
+PART_NAME
+ LED8 'LTST-C230KGKT_LED_LTST-C230KGKT_LTO_LED GREEN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS17155@160-1456-2-ND.LTST-C230KGKT.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins17155@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins17155@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1100,120)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1100,120,1130,150)',
+ SECTION='';
+
+PART_NAME
+ LED9 'LTST-C230KGKT_LED_LTST-C230KGKT_LTO_LED GREEN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS17173@160-1456-2-ND.LTST-C230KGKT.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins17173@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins17173@\160-1456-2-nd\.\ltst-c230kgkt.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1100,40)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1100,40,1130,70)',
+ SECTION='';
+
+PART_NAME
+ Q1 'FQD13N06LTM_TO229P991X239-3N_FQD13N06LTM':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS118108@FQD13N06LTM.FQD13N06LTM.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins118108@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins118108@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(190,450)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(190,450,220,490)',
+ SECTION='';
+
+PART_NAME
+ Q2 'FQD13N06LTM_TO229P991X239-3N_FQD13N06LTM':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS119001@FQD13N06LTM.FQD13N06LTM.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins119001@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins119001@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(460,450)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(460,450,490,490)',
+ SECTION='';
+
+PART_NAME
+ Q3 'FQD13N06LTM_TO229P991X239-3N_FQD13N06LTM':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS119486@FQD13N06LTM.FQD13N06LTM.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins119486@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins119486@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(730,450)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(730,450,760,490)',
+ SECTION='';
+
+PART_NAME
+ Q4 'FQD13N06LTM_TO229P991X239-3N_FQD13N06LTM':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS119985@FQD13N06LTM.FQD13N06LTM.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins119985@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins119985@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1000,450)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1000,450,1030,490)',
+ SECTION='';
+
+PART_NAME
+ Q5 'FQD13N06LTM_TO229P991X239-3N_FQD13N06LTM':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS120500@FQD13N06LTM.FQD13N06LTM.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins120500@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins120500@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1270,450)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1270,450,1300,490)',
+ SECTION='';
+
+PART_NAME
+ Q6 'FQD13N06LTM_TO229P991X239-3N_FQD13N06LTM':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS121029@FQD13N06LTM.FQD13N06LTM.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins121029@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins121029@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1540,450)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1540,450,1570,490)',
+ SECTION='';
+
+PART_NAME
+ Q7 'FQD13N06LTM_TO229P991X239-3N_FQD13N06LTM':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS129151@FQD13N06LTM.FQD13N06LTM.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins129151@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins129151@fqd13n06ltm.\fqd13n06ltm.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(520,920)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(520,920,550,960)',
+ SECTION='';
+
+PART_NAME
+ R1 'RES1_SMR1206_DISCRETE_1.5K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS1368@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins1368@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins1368@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(270,720)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(270,720,290,750)',
+ SECTION='';
+
+PART_NAME
+ R10 'RES1_SMR1206_DISCRETE_5K_1%':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS14115@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins14115@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins14115@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1020,760)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1020,760,1040,790)',
+ SECTION='';
+
+PART_NAME
+ R100 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS48264@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins48264@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins48264@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2380,1700)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2380,1700,2410,1720)',
+ SECTION='';
+
+PART_NAME
+ R101 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS48348@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins48348@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins48348@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2150,1780)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2150,1780,2180,1800)',
+ SECTION='';
+
+PART_NAME
+ R102 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS50806@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins50806@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins50806@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,530)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,530,1380,550)',
+ SECTION='';
+
+PART_NAME
+ R103 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS50826@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins50826@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins50826@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,530)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,530,1550,550)',
+ SECTION='';
+
+PART_NAME
+ R104 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS52328@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins52328@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins52328@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1000)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1000,1380,1020)',
+ SECTION='';
+
+PART_NAME
+ R105 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS52348@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins52348@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins52348@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1000)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1000,1550,1020)',
+ SECTION='';
+
+PART_NAME
+ R106 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS54187@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins54187@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins54187@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1480)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1480,1380,1500)',
+ SECTION='';
+
+PART_NAME
+ R107 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS54207@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins54207@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins54207@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1480)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1480,1550,1500)',
+ SECTION='';
+
+PART_NAME
+ R108 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS55524@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins55524@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins55524@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1730,860)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1730,860,1760,880)',
+ SECTION='';
+
+PART_NAME
+ R109 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS55544@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins55544@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins55544@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1900,860)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1900,860,1930,880)',
+ SECTION='';
+
+PART_NAME
+ R11 'RES1_SMR1206_DISCRETE_330_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS17868@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins17868@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins17868@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1460,110)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1460,110,1490,130)',
+ SECTION='';
+
+PART_NAME
+ R110 'RES1_SMR1206_DISCRETE_10K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS104425@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins104425@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins104425@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(260,1820)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(260,1820,280,1850)',
+ SECTION='';
+
+PART_NAME
+ R111 'RES1_SMR1206_DISCRETE_250_1%':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS109864@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins109864@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins109864@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(720,1630)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(720,1630,750,1650)',
+ SECTION='';
+
+PART_NAME
+ R112 'RES1_SMR1206_DISCRETE_0_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS118259@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins118259@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins118259@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(20,390)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(20,390,40,420)',
+ SECTION='';
+
+PART_NAME
+ R113 'RES1_SMR1206_DISCRETE_10K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS118385@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins118385@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins118385@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(130,500)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(130,500,150,530)',
+ SECTION='';
+
+PART_NAME
+ R114 'RES1_SMR1206_DISCRETE_0_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS118945@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins118945@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins118945@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(290,390)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(290,390,310,420)',
+ SECTION='';
+
+PART_NAME
+ R115 'RES1_SMR1206_DISCRETE_10K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS119039@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins119039@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins119039@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(400,500)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(400,500,420,530)',
+ SECTION='';
+
+PART_NAME
+ R116 'RES1_SMR1206_DISCRETE_0_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS119430@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins119430@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins119430@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,390)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(560,390,580,420)',
+ SECTION='';
+
+PART_NAME
+ R117 'RES1_SMR1206_DISCRETE_10K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS119524@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins119524@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins119524@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(670,500)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(670,500,690,530)',
+ SECTION='';
+
+PART_NAME
+ R118 'RES1_SMR1206_DISCRETE_0_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS119929@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins119929@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins119929@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(830,390)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(830,390,850,420)',
+ SECTION='';
+
+PART_NAME
+ R119 'RES1_SMR1206_DISCRETE_10K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS120023@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins120023@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins120023@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(940,500)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(940,500,960,530)',
+ SECTION='';
+
+PART_NAME
+ R12 'RES1_SMR1206_DISCRETE_330_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS17938@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins17938@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins17938@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1460,170)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1460,170,1490,190)',
+ SECTION='';
+
+PART_NAME
+ R120 'RES1_SMR1206_DISCRETE_0_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS120444@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins120444@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins120444@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1100,390)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1100,390,1120,420)',
+ SECTION='';
+
+PART_NAME
+ R121 'RES1_SMR1206_DISCRETE_10K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS120538@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins120538@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins120538@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1210,500)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1210,500,1230,530)',
+ SECTION='';
+
+PART_NAME
+ R122 'RES1_SMR1206_DISCRETE_0_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS120973@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins120973@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins120973@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1370,390)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1370,390,1390,420)',
+ SECTION='';
+
+PART_NAME
+ R123 'RES1_SMR1206_DISCRETE_10K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS121067@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins121067@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins121067@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1480,500)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1480,500,1500,530)',
+ SECTION='';
+
+PART_NAME
+ R124 'RES1_SMR1206_DISCRETE_120 OHM_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS122465@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins122465@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page10_ins122465@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(550,270)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(550,270,570,300)',
+ SECTION='';
+
+PART_NAME
+ R125 'RES1_SMR1206_DISCRETE_0R_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS129179@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins129179@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins129179@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(350,890)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(350,890,370,920)',
+ SECTION='';
+
+PART_NAME
+ R126 'RES1_SMR1206_DISCRETE_10K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS129791@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins129791@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins129791@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(480,970)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(480,970,500,1000)',
+ SECTION='';
+
+PART_NAME
+ R127 'RES1_SMR1206_DISCRETE_0_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS131430@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins131430@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins131430@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(580,400)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(580,400,610,420)',
+ SECTION='';
+
+PART_NAME
+ R128 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS135838@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins135838@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins135838@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(680,450)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(680,450,700,480)',
+ SECTION='';
+
+PART_NAME
+ R129 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS136540@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins136540@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins136540@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(610,540)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(610,540,630,570)',
+ SECTION='';
+
+PART_NAME
+ R13 'RES1_SMR1206_DISCRETE_330_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS17968@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins17968@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins17968@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1040,120)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1040,120,1070,140)',
+ SECTION='';
+
+PART_NAME
+ R130 'RES1_SMR1206_DISCRETE_10_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS136895@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins136895@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins136895@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(330,850)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(330,850,360,870)',
+ SECTION='';
+
+PART_NAME
+ R131 'RES1_SMR1206_DISCRETE_10_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS137096@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins137096@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins137096@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(330,930)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(330,930,360,950)',
+ SECTION='';
+
+PART_NAME
+ R132 'RES1_SMR1206_DISCRETE_19.6K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS138698@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins138698@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins138698@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(950,870)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(950,870,980,890)',
+ SECTION='';
+
+PART_NAME
+ R133 'RES1_SMR1206_DISCRETE_19.6K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS138728@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins138728@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins138728@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(950,920)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(950,920,980,940)',
+ SECTION='';
+
+PART_NAME
+ R134 'RES1_SMR1206_DISCRETE_47K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS138820@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins138820@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins138820@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1040,750)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1040,750,1070,770)',
+ SECTION='';
+
+PART_NAME
+ R135 'RES1_SMR1206_DISCRETE_47K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS139035@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins139035@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins139035@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1100,970)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1100,970,1120,1000)',
+ SECTION='';
+
+PART_NAME
+ R136 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS184995@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins184995@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins184995@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1950)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1950,1380,1970)',
+ SECTION='';
+
+PART_NAME
+ R137 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS185015@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins185015@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins185015@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1950)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1950,1550,1970)',
+ SECTION='';
+
+PART_NAME
+ R138 'RES1_SMR1206_DISCRETE_0R_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS247317@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins247317@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins247317@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1370,530)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1370,530,1400,550)',
+ SECTION='';
+
+PART_NAME
+ R14 'RES1_SMR1206_DISCRETE_330_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS17998@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins17998@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins17998@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1040,40)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1040,40,1070,60)',
+ SECTION='';
+
+PART_NAME
+ R15 'RES1_SMR1206_DISCRETE_47K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS20805@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins20805@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins20805@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(330,110)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(330,110,350,140)',
+ SECTION='';
+
+PART_NAME
+ R16 'RES1_SMR1206_DISCRETE_47K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS22045@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins22045@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins22045@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1300,860)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1300,860,1320,890)',
+ SECTION='';
+
+PART_NAME
+ R17 'RES1_SMR1206_DISCRETE_47K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS22085@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins22085@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins22085@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1110,900)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1110,900,1130,930)',
+ SECTION='';
+
+PART_NAME
+ R18 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS22899@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins22899@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins22899@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2380,110)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2380,110,2410,130)',
+ SECTION='';
+
+PART_NAME
+ R19 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS22948@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins22948@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins22948@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2150,190)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2150,190,2180,210)',
+ SECTION='';
+
+PART_NAME
+ R2 'RES1_SMR1206_DISCRETE_1.5K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS1511@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins1511@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins1511@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,730)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(420,730,440,760)',
+ SECTION='';
+
+PART_NAME
+ R20 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS23173@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins23173@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins23173@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,110)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,110,1550,130)',
+ SECTION='';
+
+PART_NAME
+ R21 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS23203@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins23203@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins23203@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,110)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,110,1380,130)',
+ SECTION='';
+
+PART_NAME
+ R22 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS23514@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins23514@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins23514@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,180)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,180,1380,200)',
+ SECTION='';
+
+PART_NAME
+ R23 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS23534@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins23534@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins23534@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,180)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,180,1550,200)',
+ SECTION='';
+
+PART_NAME
+ R24 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS23686@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins23686@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins23686@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,250)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,250,1380,270)',
+ SECTION='';
+
+PART_NAME
+ R25 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS23706@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins23706@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins23706@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,250)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,250,1550,270)',
+ SECTION='';
+
+PART_NAME
+ R26 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS23872@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins23872@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins23872@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,320)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,320,1380,340)',
+ SECTION='';
+
+PART_NAME
+ R27 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS23892@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins23892@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins23892@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,320)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,320,1550,340)',
+ SECTION='';
+
+PART_NAME
+ R28 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS24070@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins24070@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins24070@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,390)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,390,1380,410)',
+ SECTION='';
+
+PART_NAME
+ R29 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS24090@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins24090@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins24090@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,390)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,390,1550,410)',
+ SECTION='';
+
+PART_NAME
+ R3 'RES1_SMR1206_DISCRETE_0R_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS3998@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins3998@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins3998@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1360,350)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1360,350,1390,370)',
+ SECTION='';
+
+PART_NAME
+ R30 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS24280@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins24280@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins24280@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,460)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,460,1380,480)',
+ SECTION='';
+
+PART_NAME
+ R31 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS24300@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins24300@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins24300@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,460)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,460,1550,480)',
+ SECTION='';
+
+PART_NAME
+ R32 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39282@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39282@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39282@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,580)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,580,1380,600)',
+ SECTION='';
+
+PART_NAME
+ R33 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39302@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39302@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39302@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,580)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,580,1550,600)',
+ SECTION='';
+
+PART_NAME
+ R34 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39360@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39360@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39360@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,650)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,650,1380,670)',
+ SECTION='';
+
+PART_NAME
+ R35 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39380@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39380@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39380@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,650)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,650,1550,670)',
+ SECTION='';
+
+PART_NAME
+ R36 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39438@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39438@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39438@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,720)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,720,1380,740)',
+ SECTION='';
+
+PART_NAME
+ R37 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39458@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39458@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39458@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,720)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,720,1550,740)',
+ SECTION='';
+
+PART_NAME
+ R38 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39516@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39516@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39516@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,790)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,790,1380,810)',
+ SECTION='';
+
+PART_NAME
+ R39 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39536@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39536@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39536@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,790)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,790,1550,810)',
+ SECTION='';
+
+PART_NAME
+ R4 'RES1_SMR1206_DISCRETE_500_1%':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS4731@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins4731@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins4731@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1240,320)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1240,320,1260,350)',
+ SECTION='';
+
+PART_NAME
+ R40 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39594@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39594@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39594@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,860)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,860,1380,880)',
+ SECTION='';
+
+PART_NAME
+ R41 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39614@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39614@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39614@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,860)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,860,1550,880)',
+ SECTION='';
+
+PART_NAME
+ R42 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39672@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39672@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39672@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,930)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,930,1380,950)',
+ SECTION='';
+
+PART_NAME
+ R43 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS39692@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins39692@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins39692@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,930)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,930,1550,950)',
+ SECTION='';
+
+PART_NAME
+ R44 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41381@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41381@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41381@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1060)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1060,1380,1080)',
+ SECTION='';
+
+PART_NAME
+ R45 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41401@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41401@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41401@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1060)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1060,1550,1080)',
+ SECTION='';
+
+PART_NAME
+ R46 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41459@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41459@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41459@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1130)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1130,1380,1150)',
+ SECTION='';
+
+PART_NAME
+ R47 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41479@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41479@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41479@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1130)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1130,1550,1150)',
+ SECTION='';
+
+PART_NAME
+ R48 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41537@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41537@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41537@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1200)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1200,1380,1220)',
+ SECTION='';
+
+PART_NAME
+ R49 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41557@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41557@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41557@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1200)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1200,1550,1220)',
+ SECTION='';
+
+PART_NAME
+ R5 'RES1_SMR1206_DISCRETE_500_1%':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS6015@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins6015@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins6015@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1230,470)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1230,470,1250,500)',
+ SECTION='';
+
+PART_NAME
+ R50 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41615@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41615@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41615@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1270)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1270,1380,1290)',
+ SECTION='';
+
+PART_NAME
+ R51 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41635@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41635@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41635@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1270)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1270,1550,1290)',
+ SECTION='';
+
+PART_NAME
+ R52 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41693@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41693@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41693@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1340)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1340,1380,1360)',
+ SECTION='';
+
+PART_NAME
+ R53 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41713@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41713@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41713@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1340)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1340,1550,1360)',
+ SECTION='';
+
+PART_NAME
+ R54 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41771@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41771@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41771@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1410)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1410,1380,1430)',
+ SECTION='';
+
+PART_NAME
+ R55 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS41791@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins41791@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins41791@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1410)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1410,1550,1430)',
+ SECTION='';
+
+PART_NAME
+ R56 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42417@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42417@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42417@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1550)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1550,1380,1570)',
+ SECTION='';
+
+PART_NAME
+ R57 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42437@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42437@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42437@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1550)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1550,1550,1570)',
+ SECTION='';
+
+PART_NAME
+ R58 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42495@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42495@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42495@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1620)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1620,1380,1640)',
+ SECTION='';
+
+PART_NAME
+ R59 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42515@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42515@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42515@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1620)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1620,1550,1640)',
+ SECTION='';
+
+PART_NAME
+ R6 'RES1_SMR1206_DISCRETE_330_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS6705@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins6705@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins6705@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1230,640)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1230,640,1250,670)',
+ SECTION='';
+
+PART_NAME
+ R60 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42573@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42573@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42573@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1690)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1690,1380,1710)',
+ SECTION='';
+
+PART_NAME
+ R61 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42593@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42593@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42593@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1690)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1690,1550,1710)',
+ SECTION='';
+
+PART_NAME
+ R62 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42651@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42651@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42651@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1760)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1760,1380,1780)',
+ SECTION='';
+
+PART_NAME
+ R63 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42671@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42671@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42671@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1760)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1760,1550,1780)',
+ SECTION='';
+
+PART_NAME
+ R64 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42729@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42729@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42729@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1830)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1830,1380,1850)',
+ SECTION='';
+
+PART_NAME
+ R65 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42749@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42749@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42749@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1830)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1830,1550,1850)',
+ SECTION='';
+
+PART_NAME
+ R66 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42807@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42807@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42807@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1350,1900)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1350,1900,1380,1920)',
+ SECTION='';
+
+PART_NAME
+ R67 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS42827@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins42827@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins42827@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1520,1900)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1520,1900,1550,1920)',
+ SECTION='';
+
+PART_NAME
+ R68 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43489@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43489@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43489@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1730,440)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1730,440,1760,460)',
+ SECTION='';
+
+PART_NAME
+ R69 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43509@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43509@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43509@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1900,440)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1900,440,1930,460)',
+ SECTION='';
+
+PART_NAME
+ R7 'RES1_SMR1206_DISCRETE_0R_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS6752@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins6752@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins6752@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1290,690)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1290,690,1320,710)',
+ SECTION='';
+
+PART_NAME
+ R70 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43567@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43567@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43567@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1730,510)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1730,510,1760,530)',
+ SECTION='';
+
+PART_NAME
+ R71 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43587@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43587@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43587@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1900,510)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1900,510,1930,530)',
+ SECTION='';
+
+PART_NAME
+ R72 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43645@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43645@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43645@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1730,580)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1730,580,1760,600)',
+ SECTION='';
+
+PART_NAME
+ R73 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43665@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43665@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43665@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1900,580)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1900,580,1930,600)',
+ SECTION='';
+
+PART_NAME
+ R74 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43723@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43723@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43723@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1730,650)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1730,650,1760,670)',
+ SECTION='';
+
+PART_NAME
+ R75 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43743@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43743@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43743@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1900,650)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1900,650,1930,670)',
+ SECTION='';
+
+PART_NAME
+ R76 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43801@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43801@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43801@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1730,720)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1730,720,1760,740)',
+ SECTION='';
+
+PART_NAME
+ R77 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43821@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43821@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43821@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1900,720)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1900,720,1930,740)',
+ SECTION='';
+
+PART_NAME
+ R78 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43879@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43879@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43879@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1730,790)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1730,790,1760,810)',
+ SECTION='';
+
+PART_NAME
+ R79 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS43899@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins43899@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins43899@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1900,790)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1900,790,1930,810)',
+ SECTION='';
+
+PART_NAME
+ R8 'RES1_SMR1206_DISCRETE_47K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS7594@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins7594@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins7594@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(200,980)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(200,980,230,1000)',
+ SECTION='';
+
+PART_NAME
+ R80 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS44597@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins44597@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins44597@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1740,1040)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1740,1040,1770,1060)',
+ SECTION='';
+
+PART_NAME
+ R81 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS44617@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins44617@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins44617@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1910,1040)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1910,1040,1940,1060)',
+ SECTION='';
+
+PART_NAME
+ R82 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS44675@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins44675@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins44675@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1740,1110)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1740,1110,1770,1130)',
+ SECTION='';
+
+PART_NAME
+ R83 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS44695@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins44695@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins44695@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1910,1110)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1910,1110,1940,1130)',
+ SECTION='';
+
+PART_NAME
+ R84 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS44753@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins44753@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins44753@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1740,1180)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1740,1180,1770,1200)',
+ SECTION='';
+
+PART_NAME
+ R85 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS44773@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins44773@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins44773@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1910,1180)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1910,1180,1940,1200)',
+ SECTION='';
+
+PART_NAME
+ R86 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS44831@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins44831@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins44831@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1740,1250)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1740,1250,1770,1270)',
+ SECTION='';
+
+PART_NAME
+ R87 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS44851@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins44851@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins44851@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1910,1250)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1910,1250,1940,1270)',
+ SECTION='';
+
+PART_NAME
+ R88 'RES1_SMR1206_DISCRETE_470K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS44909@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins44909@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins44909@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1740,1320)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1740,1320,1770,1340)',
+ SECTION='';
+
+PART_NAME
+ R89 'RES1_SMR1206_DISCRETE_100K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS44929@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins44929@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins44929@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1910,1320)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1910,1320,1940,1340)',
+ SECTION='';
+
+PART_NAME
+ R9 'RES1_SMR1206_DISCRETE_47K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS8264@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins8264@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins8264@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(550,990)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(550,990,580,1010)',
+ SECTION='';
+
+PART_NAME
+ R92 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS45948@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins45948@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins45948@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2380,290)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2380,290,2410,310)',
+ SECTION='';
+
+PART_NAME
+ R93 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS46032@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins46032@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins46032@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2150,370)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2150,370,2180,390)',
+ SECTION='';
+
+PART_NAME
+ R94 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS46510@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins46510@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins46510@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2500,440)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2500,440,2530,460)',
+ SECTION='';
+
+PART_NAME
+ R95 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS46594@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins46594@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins46594@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2270,520)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2270,520,2300,540)',
+ SECTION='';
+
+PART_NAME
+ R96 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS47084@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins47084@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins47084@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2510,1040)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2510,1040,2540,1060)',
+ SECTION='';
+
+PART_NAME
+ R97 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS47168@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins47168@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins47168@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2280,1120)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2280,1120,2310,1140)',
+ SECTION='';
+
+PART_NAME
+ R98 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS47668@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins47668@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins47668@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2380,1500)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2380,1500,2410,1520)',
+ SECTION='';
+
+PART_NAME
+ R99 'RES1_SMR1206_DISCRETE_1K_':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS47752@SYMBOLS.RES1.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins47752@symbols.\res1.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins47752@symbols.\res1.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2150,1580)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(2150,1580,2180,1600)',
+ SECTION='';
+
+PART_NAME
+ SW1 '1825027-8_DIP4_3_1825027-8':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS7506@450-1657-ND.1825027-8.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins7506@\450-1657-nd\.\1825027-8.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins7506@\450-1657-nd\.\1825027-8.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(80,980)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(80,980,120,1010)',
+ SECTION='';
+
+PART_NAME
+ SW2 '1825027-8_DIP4_3_1825027-8':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS8244@450-1657-ND.1825027-8.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins8244@\450-1657-nd\.\1825027-8.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins8244@\450-1657-nd\.\1825027-8.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(430,990)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(430,990,470,1020)',
+ SECTION='';
+
+PART_NAME
+ SW3 '1825027-8_DIP4_3_1825027-8':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS19912@450-1657-ND.1825027-8.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins19912@\450-1657-nd\.\1825027-8.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins19912@\450-1657-nd\.\1825027-8.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(190,60)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(190,60,230,90)',
+ SECTION='';
+
+PART_NAME
+ TP1 '5015_KEYSTONE_5015_VPS':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS154311@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins154311@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins154311@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,420)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,420,270,440)',
+ SECTION='';
+
+PART_NAME
+ TP10 '5015_KEYSTONE_5015_D3V3':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS155236@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins155236@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins155236@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1170,560)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1170,560,1190,580)',
+ SECTION='';
+
+PART_NAME
+ TP11 '5015_KEYSTONE_5015_JTAGRST':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS155542@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins155542@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins155542@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(450,180)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(450,180,470,200)',
+ SECTION='';
+
+PART_NAME
+ TP12 '5015_KEYSTONE_5015_UP3V3':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS155620@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins155620@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins155620@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(20,370)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(20,370,40,390)',
+ SECTION='';
+
+PART_NAME
+ TP13 '5015_KEYSTONE_5015_SMCK':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS155912@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins155912@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins155912@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1000,390)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1000,390,1020,410)',
+ SECTION='';
+
+PART_NAME
+ TP14 '5015_KEYSTONE_5015_UMCK':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS155948@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins155948@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins155948@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1000,400)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1000,400,1020,420)',
+ SECTION='';
+
+PART_NAME
+ TP15 '5015_KEYSTONE_5015_ACK':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS155972@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins155972@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins155972@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1000,410)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1000,410,1020,430)',
+ SECTION='';
+
+PART_NAME
+ TP16 '5015_KEYSTONE_5015_A2V5REF':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS156002@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins156002@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins156002@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,1660)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(560,1660,580,1680)',
+ SECTION='';
+
+PART_NAME
+ TP17 '5015_KEYSTONE_5015_MCK':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS156048@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins156048@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins156048@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(610,1860)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(610,1860,630,1880)',
+ SECTION='';
+
+PART_NAME
+ TP18 '5015_KEYSTONE_5015_CS0THM':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS156170@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins156170@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins156170@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,70)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(420,70,440,90)',
+ SECTION='';
+
+PART_NAME
+ TP19 '5015_KEYSTONE_5015_RDY0THM':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS156436@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins156436@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins156436@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(680,70)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(680,70,700,90)',
+ SECTION='';
+
+PART_NAME
+ TP2 '5015_KEYSTONE_5015_15VDC/DC':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS247189@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins247189@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins247189@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(490,550)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(490,550,510,570)',
+ SECTION='';
+
+PART_NAME
+ TP20 '5015_KEYSTONE_5015_MITHM1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS157482@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins157482@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins157482@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(200,320)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(200,320,220,340)',
+ SECTION='';
+
+PART_NAME
+ TP21 '5015_KEYSTONE_5015_MOTHM1':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS157517@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins157517@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins157517@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(240,330)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(240,330,260,350)',
+ SECTION='';
+
+PART_NAME
+ TP22 '5015_KEYSTONE_5015_SCKTHM':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS157552@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins157552@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins157552@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(240,380)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(240,380,260,400)',
+ SECTION='';
+
+PART_NAME
+ TP23 '5015_KEYSTONE_5015_RSTTHM':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS158504@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins158504@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins158504@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(200,390)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(200,390,220,410)',
+ SECTION='';
+
+PART_NAME
+ TP24 '5015_KEYSTONE_5015_MITHM2':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS163671@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins163671@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins163671@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(110,1050)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(110,1050,130,1070)',
+ SECTION='';
+
+PART_NAME
+ TP25 '5015_KEYSTONE_5015_MOTHM2':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS163685@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins163685@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins163685@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(110,1100)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(110,1100,130,1120)',
+ SECTION='';
+
+PART_NAME
+ TP26 '5015_KEYSTONE_5015_APWR0':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS171708@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins171708@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins171708@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1620,90)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1620,90,1640,110)',
+ SECTION='';
+
+PART_NAME
+ TP27 '5015_KEYSTONE_5015_THMH5':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS172082@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins172082@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins172082@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1470,70)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1470,70,1490,90)',
+ SECTION='';
+
+PART_NAME
+ TP28 '5015_KEYSTONE_5015_TEST':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS187145@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins187145@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page4_ins187145@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(250,180)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(250,180,270,200)',
+ SECTION='';
+
+PART_NAME
+ TP29 '5015_KEYSTONE_5015_RXUART':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS187605@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins187605@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page10_ins187605@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(270,290)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(270,290,290,310)',
+ SECTION='';
+
+PART_NAME
+ TP3 '5015_KEYSTONE_5015_12VAUX':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS154626@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins154626@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins154626@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(190,610)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(190,610,210,630)',
+ SECTION='';
+
+PART_NAME
+ TP30 '5015_KEYSTONE_5015_TXUART':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS187645@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins187645@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page10_ins187645@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(270,340)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(270,340,290,360)',
+ SECTION='';
+
+PART_NAME
+ TP31 '5015_KEYSTONE_5015_SCLKMISC':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS187730@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins187730@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins187730@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(450,440)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(450,440,470,460)',
+ SECTION='';
+
+PART_NAME
+ TP32 '5015_KEYSTONE_5015_MIMISC':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS187752@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins187752@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins187752@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(760,440)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(760,440,780,460)',
+ SECTION='';
+
+PART_NAME
+ TP33 '5015_KEYSTONE_5015_CSMICS':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS187774@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins187774@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins187774@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(800,440)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(800,440,820,460)',
+ SECTION='';
+
+PART_NAME
+ TP34 '5015_KEYSTONE_5015_MOMISC':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS187796@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins187796@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins187796@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(730,440)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(730,440,750,460)',
+ SECTION='';
+
+PART_NAME
+ TP35 '5015_KEYSTONE_5015_RDYMISC':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS188219@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins188219@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins188219@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(690,440)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(690,440,710,460)',
+ SECTION='';
+
+PART_NAME
+ TP36 '5015_KEYSTONE_5015_CANH':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS188382@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins188382@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins188382@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(480,40)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(480,40,500,60)',
+ SECTION='';
+
+PART_NAME
+ TP37 '5015_KEYSTONE_5015_CANL':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS188412@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins188412@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins188412@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,140)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(560,140,580,160)',
+ SECTION='';
+
+PART_NAME
+ TP38 '5015_KEYSTONE_5015_VREF':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS188450@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins188450@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins188450@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,270)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(560,270,580,290)',
+ SECTION='';
+
+PART_NAME
+ TP39 '5015_KEYSTONE_5015_CAN5V':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS188476@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins188476@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins188476@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(820,220)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(820,220,840,240)',
+ SECTION='';
+
+PART_NAME
+ TP4 '5015_KEYSTONE_5015_PGND':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS154700@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins154700@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins154700@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,790)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(420,790,440,810)',
+ SECTION='';
+
+PART_NAME
+ TP40 '5015_KEYSTONE_5015_TXCAN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS188542@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins188542@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins188542@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(830,580)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(830,580,850,600)',
+ SECTION='';
+
+PART_NAME
+ TP41 '5015_KEYSTONE_5015_CANGND':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS188580@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins188580@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins188580@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(710,240)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(710,240,730,260)',
+ SECTION='';
+
+PART_NAME
+ TP42 '5015_KEYSTONE_5015_RXCAN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS188827@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins188827@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins188827@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(770,600)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(770,600,790,620)',
+ SECTION='';
+
+PART_NAME
+ TP43 '5015_KEYSTONE_5015_CKOCAN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS188865@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins188865@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins188865@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(730,700)',
+ SCH_ORIENT='(180)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(730,700,750,720)',
+ SECTION='';
+
+PART_NAME
+ TP44 '5015_KEYSTONE_5015_MICAN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS188891@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins188891@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins188891@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1080,810)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1080,810,1100,830)',
+ SECTION='';
+
+PART_NAME
+ TP45 '5015_KEYSTONE_5015_INTCAN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS188935@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins188935@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins188935@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1050,810)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1050,810,1070,830)',
+ SECTION='';
+
+PART_NAME
+ TP46 '5015_KEYSTONE_5015_CSCAN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS189072@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins189072@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins189072@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(970,860)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(970,860,990,880)',
+ SECTION='';
+
+PART_NAME
+ TP47 '5015_KEYSTONE_5015_MOCAN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS189102@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins189102@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins189102@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(990,920)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(990,920,1010,940)',
+ SECTION='';
+
+PART_NAME
+ TP48 '5015_KEYSTONE_5015_CKCAN':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS189124@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins189124@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins189124@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1020,960)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1020,960,1040,980)',
+ SECTION='';
+
+PART_NAME
+ TP49 '5015_KEYSTONE_5015_RDYCURR':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS189259@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins189259@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins189259@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(870,350)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(870,350,890,370)',
+ SECTION='';
+
+PART_NAME
+ TP5 '5015_KEYSTONE_5015_D5V':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS154872@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins154872@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins154872@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1390,280)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1390,280,1410,300)',
+ SECTION='';
+
+PART_NAME
+ TP50 '5015_KEYSTONE_5015_MOCURR':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS189281@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins189281@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins189281@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(910,350)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(910,350,930,370)',
+ SECTION='';
+
+PART_NAME
+ TP51 '5015_KEYSTONE_5015_MICURR':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS189303@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins189303@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins189303@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(950,350)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(950,350,970,370)',
+ SECTION='';
+
+PART_NAME
+ TP52 '5015_KEYSTONE_5015_CSCURR':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS189532@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins189532@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins189532@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(940,150)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(940,150,960,170)',
+ SECTION='';
+
+PART_NAME
+ TP53 '5015_KEYSTONE_5015_SHNT OUT':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS189713@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins189713@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins189713@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1140,720)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1140,720,1160,740)',
+ SECTION='';
+
+PART_NAME
+ TP6 '5015_KEYSTONE_5015_A5V':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS154903@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins154903@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins154903@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1390,430)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1390,430,1410,450)',
+ SECTION='';
+
+PART_NAME
+ TP7 '5015_KEYSTONE_5015_AGND':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS154935@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins154935@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins154935@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1450,530)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1450,530,1470,550)',
+ SECTION='';
+
+PART_NAME
+ TP8 '5015_KEYSTONE_5015_DGND':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS155040@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins155040@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins155040@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1410,690)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1410,690,1430,710)',
+ SECTION='';
+
+PART_NAME
+ TP9 '5015_KEYSTONE_5015_D5GND':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS155137@5015.5015.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins155137@\5015\.\5015.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins155137@\5015\.\5015.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1470,350)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1470,350,1490,370)',
+ SECTION='';
+
+PART_NAME
+ U1 'R-78E5P0-1P0_0_R-78CE-1P0_SIP3_11P6X8P5X10P4__R-78':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS2468@INITIALDRAFT.R-78E5P0-1P0_0.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins2468@initialdraft.\r-78e5p0-1p0_0.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins2468@initialdraft.\r-78e5p0-1p0_0.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(830,270)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(830,270,880,370)',
+ SECTION='';
+
+PART_NAME
+ U10 'AD7739BRU_0_RU_24_ADI_AD7739':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS31663@INITIALDRAFT.AD7739BRU_0.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins31663@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins31663@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(470,1130)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(470,1130,650,1280)',
+ SECTION='';
+
+PART_NAME
+ U11 'AD7739BRU_0_RU_24_ADI_AD7739':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS32770@INITIALDRAFT.AD7739BRU_0.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins32770@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins32770@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(470,1390)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(470,1390,650,1540)',
+ SECTION='';
+
+PART_NAME
+ U12 'AD8628ARZ-REEL7_SOIC8_AD8628ARZ-REEL7':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS45900@ORCADCAPTUREOLB.AD8628ARZ-REEL7.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins45900@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins45900@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2110,260)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(2110,260,2210,330)',
+ SECTION='';
+
+PART_NAME
+ U13 'AD8628ARZ-REEL7_SOIC8_AD8628ARZ-REEL7':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS46462@ORCADCAPTUREOLB.AD8628ARZ-REEL7.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins46462@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins46462@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2230,410)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(2230,410,2330,480)',
+ SECTION='';
+
+PART_NAME
+ U14 'AD8628ARZ-REEL7_SOIC8_AD8628ARZ-REEL7':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS47036@ORCADCAPTUREOLB.AD8628ARZ-REEL7.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins47036@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins47036@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2240,1010)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(2240,1010,2340,1080)',
+ SECTION='';
+
+PART_NAME
+ U15 'AD8628ARZ-REEL7_SOIC8_AD8628ARZ-REEL7':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS47620@ORCADCAPTUREOLB.AD8628ARZ-REEL7.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins47620@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins47620@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2110,1470)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(2110,1470,2210,1540)',
+ SECTION='';
+
+PART_NAME
+ U16 'AD8628ARZ-REEL7_SOIC8_AD8628ARZ-REEL7':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS48216@ORCADCAPTUREOLB.AD8628ARZ-REEL7.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins48216@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins48216@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2110,1670)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(2110,1670,2210,1740)',
+ SECTION='';
+
+PART_NAME
+ U17 'ADR421BR_SOIC8_ADR421BR':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS101933@ORCADCAPTUREOLB.ADR421BR.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins101933@orcadcaptureolb.\adr421br.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins101933@orcadcaptureolb.\adr421br.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(420,1650)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(420,1650,520,1720)',
+ SECTION='';
+
+PART_NAME
+ U18 'ECS-2520MVLC-041-BN-TR_0_SOT143_ECS-2520MVLC-041-BN-TR':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS101974@INITIALDRAFT.ECS-2520MVLC-041-BN-TR_0.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins101974@initialdraft.\ecs-2520mvlc-041-bn-tr_0.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins101974@initialdraft.\ecs-2520mvlc-041-bn-tr_0.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(340,1830)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(340,1830,500,1880)',
+ SECTION='';
+
+PART_NAME
+ U19 'ISL83488IBZ-T_SOIC8_ISL83488IBZ-T':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS122310@ISL83488IBZ-T.ISL83488IBZ-T.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins122310@\isl83488ibz-t\.\isl83488ibz-t.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page10_ins122310@\isl83488ibz-t\.\isl83488ibz-t.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(330,300)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(330,300,400,350)',
+ SECTION='';
+
+PART_NAME
+ U2 'R-78E5P0-1P0_0_R-78CE-1P0_SIP3_11P6X8P5X10P4__R-78':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS2506@INITIALDRAFT.R-78E5P0-1P0_0.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins2506@initialdraft.\r-78e5p0-1p0_0.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page8_ins2506@initialdraft.\r-78e5p0-1p0_0.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(920,470)',
+ SCH_ORIENT='(270)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(920,470,970,570)',
+ SECTION='';
+
+PART_NAME
+ U20 'AD7734BRUZ_RU_28_ADI_AD7734BRUZ':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS123220@505-AD7734BRUZ-ND.AD7734BRUZ.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins123220@\505-ad7734bruz-nd\.\ad7734bruz.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page1_ins123220@\505-ad7734bruz-nd\.\ad7734bruz.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(500,190)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(500,190,660,420)',
+ SECTION='';
+
+PART_NAME
+ U21 '5 PIN PLUG CIRCULAR M 12_SIPTML5005_277-2689-ND':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS130486@LIBRARY4.5 PIN PLUG CIRCULAR M 12.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins130486@library4.\5 pin plug circular m 12.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins130486@library4.\5 pin plug circular m 12.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(620,40)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(620,40,740,90)',
+ SECTION='';
+
+PART_NAME
+ U22 'AD7734BRUZ_RU_28_ADI_AD7734BRUZ':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS134074@505-AD7734BRUZ-ND.AD7734BRUZ.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins134074@\505-ad7734bruz-nd\.\ad7734bruz.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page7_ins134074@\505-ad7734bruz-nd\.\ad7734bruz.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(680,60)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(680,60,840,290)',
+ SECTION='';
+
+PART_NAME
+ U3 'MSP430F5438AMPZREP_PZ0100A_TI-B_MSP430F5438AMPZREP':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS8673@ORCADCAPTUREOLB.MSP430F5438AMPZREP.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins8673@orcadcaptureolb.\msp430f5438ampzrep.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins8673@orcadcaptureolb.\msp430f5438ampzrep.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(560,240)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(560,240,960,770)',
+ SECTION='';
+
+PART_NAME
+ U4 'BAT54C-7-F_0_SOT-23_DIO_BAT54C-7-F':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS10108@INITIALDRAFT.BAT54C-7-F_0.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins10108@initialdraft.\bat54c-7-f_0.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins10108@initialdraft.\bat54c-7-f_0.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(70,270)',
+ SCH_ORIENT='(90)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(70,270,140,330)',
+ SECTION='';
+
+PART_NAME
+ U5 'AD8628ARZ-REEL7_SOIC8_AD8628ARZ-REEL7':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS22818@ORCADCAPTUREOLB.AD8628ARZ-REEL7.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins22818@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins22818@orcadcaptureolb.\ad8628arz-reel7.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(2110,80)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(1)',
+ SCH_BBOX='(2110,80,2210,150)',
+ SECTION='';
+
+PART_NAME
+ U6 'AD7739BRU_0_RU_24_ADI_AD7739':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS25693@INITIALDRAFT.AD7739BRU_0.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins25693@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins25693@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(470,140)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(470,140,650,290)',
+ SECTION='';
+
+PART_NAME
+ U7 'AD7739BRU_0_RU_24_ADI_AD7739':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS28667@INITIALDRAFT.AD7739BRU_0.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins28667@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins28667@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(470,390)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(470,390,650,540)',
+ SECTION='';
+
+PART_NAME
+ U8 'AD7739BRU_0_RU_24_ADI_AD7739':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS29611@INITIALDRAFT.AD7739BRU_0.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins29611@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins29611@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(470,640)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(470,640,650,790)',
+ SECTION='';
+
+PART_NAME
+ U9 'AD7739BRU_0_RU_24_ADI_AD7739':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS30611@INITIALDRAFT.AD7739BRU_0.NORMAL(SCH_1)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins30611@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ P_PATH='@initialdraft.schematic1(sch_1):page2_ins30611@initialdraft.\ad7739bru_0.normal\(sch_1)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(470,890)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(470,890,650,1040)',
+ SECTION='';
+
+PART_NAME
+ Y1 'CC5V-T1A-32.768KHZ-9PF_IND_LQH31CN100K03L_ECS-.327-12.5-34B-TR':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS8452@SYMBOLS_ALL.CC5V-T1A-32.768KHZ-9PF.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins8452@symbols_all.\cc5v-t1a-32.768khz-9pf.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins8452@symbols_all.\cc5v-t1a-32.768khz-9pf.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(260,470)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(260,470,290,490)',
+ SECTION='';
+
+PART_NAME
+ Y2 'CC5V-T1A-32.768KHZ-9PF_IND_LQH31CN100K03L_16 MHZ':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS15949@SYMBOLS_ALL.CC5V-T1A-32.768KHZ-9PF.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins15949@symbols_all.\cc5v-t1a-32.768khz-9pf.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page6_ins15949@symbols_all.\cc5v-t1a-32.768khz-9pf.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(1210,290)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(1210,290,1240,310)',
+ SECTION='';
+
+PART_NAME
+ Y3 'CC5V-T1A-32.768KHZ-9PF_IND_LQH31CN100K03L_16 MHZ':;
+
+SECTION_NUMBER 1
+ '@INITIALDRAFT.SCHEMATIC1(SCH_1):INS132865@SYMBOLS_ALL.CC5V-T1A-32.768KHZ-9PF.NORMAL(CHIPS)':
+ C_PATH='@initialdraft.schematic1(sch_1):ins132865@symbols_all.\cc5v-t1a-32.768khz-9pf.normal\(chips)',
+ P_PATH='@initialdraft.schematic1(sch_1):page3_ins132865@symbols_all.\cc5v-t1a-32.768khz-9pf.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ XY='(610,770)',
+ SCH_ORIENT='(0)',
+ SCH_MIRROR='(0)',
+ SCH_BBOX='(610,770,640,790)',
+ SECTION='';
+
+END.
